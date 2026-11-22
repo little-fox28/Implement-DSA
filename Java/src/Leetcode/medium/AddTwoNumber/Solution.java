@@ -1,5 +1,7 @@
 package Leetcode.medium.AddTwoNumber;
 
+import static utils.ListNodeUtils.travlerListNode;
+
 public class Solution {
 //    public ListNode addTwoNumbers(ListNode l1, ListNode l2){
 //        ListNode dummyList = new ListNode(0);
@@ -56,24 +58,6 @@ public class Solution {
         ListNode l2 = new ListNode(5, new ListNode(6, new ListNode(4)));
 
         ListNode result = solution.addTwoNumbers(l1, l2);
-        travlerList(result);
-    }
-
-    private static void travlerList(ListNode head) {
-        if (head == null) {
-            System.out.println("Result: null");
-            return;
-        }
-        StringBuilder sb = new StringBuilder("Result: [");
-        ListNode curr = head;
-        while (curr != null) {
-            sb.append(curr.val);
-            if (curr.next != null) {
-                sb.append(", ");
-            }
-            curr = curr.next;
-        }
-        sb.append("]");
-        System.out.println(sb);
+        travlerListNode(result);
     }
 }
